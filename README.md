@@ -1,5 +1,7 @@
 # CL210 — mappe e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **CL210**.
+Schemi animati (HTML) del corso **CL210 · Red Hat OpenStack Administration II** (RHOSP 16.1): 33 pagine, una per lezione, raggruppate per capitolo. Apri `index.html`.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Pagina: https://federicovolpe.github.io/cl210-slide/
+
+Solo file HTML, nessun manuale o materiale ufficiale Red Hat. Gli scenari sono inventati e dichiarati nel piè di pagina di ogni schema, insieme agli errori degli appunti.

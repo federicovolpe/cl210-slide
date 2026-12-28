@@ -4,7 +4,7 @@ Schemi animati (HTML) del corso **CL210 · Red Hat OpenStack Administration II**
 
 Pagina: https://federicovolpe.github.io/cl210-slide/ · Mappa interattiva: `Mappa/cl210-mappa.html`
 
-Solo file HTML, nessun manuale o materiale ufficiale Red Hat. Gli scenari sono inventati e dichiarati nel piè di pagina di ogni schema, insieme agli errori degli appunti.
+Solo file HTML, nessun manuale o materiale ufficiale Red Hat. Gli scenari sono inventati e dichiarati nel piè di pagina di ogni schema.
 
 ## Licenza
 
